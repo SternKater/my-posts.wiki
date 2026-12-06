@@ -1,1 +1,1 @@
-Welcome to the my-posts wiki!
+# Errare humanum est, ignoscere — hereticum
